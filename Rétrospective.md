@@ -1,4 +1,5 @@
-**Sprint 1**
+# **Sprint 1**
+
 Points positifs
 - bonne communication dans le groupe
 - rdv client bien mené
@@ -7,7 +8,8 @@ Points positifs
 Points négatifs ou à améliorer
 - mieux maquéter
 
-**Sprint 2**
+# **Sprint 2**
+
 Points positifs
 - bonne communication dans le groupe
 
