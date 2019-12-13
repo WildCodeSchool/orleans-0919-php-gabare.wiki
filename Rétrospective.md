@@ -24,6 +24,7 @@ Points positifs
 - bonne communication dans le groupe /esprit d'échange / entraide
 - dans l'agilité avec le client
 - petit-déj du vendredi
+- petit commit
 - label rajouté "priority"
 
 Points négatifs
@@ -35,3 +36,6 @@ Points négatifs
 Risque 
 - pas d'API - projet plus simple que prévu
 
+A Améliorer
+- dev to master
+- découpage story
