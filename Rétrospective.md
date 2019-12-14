@@ -39,3 +39,4 @@ Risque
 A Améliorer
 - dev to master
 - découpage story
+- Lors de la création du sprint sur Github faire une US à la fois et les tâches correspondantes
