@@ -40,3 +40,20 @@ A Améliorer
 - dev to master
 - découpage story
 - Lors de la création du sprint sur Github faire une US à la fois et les tâches correspondantes
+
+# **Sprint 4**
+
+Points positifs
+- bien avancé
+- débloquer l'API
+- rattraper le retard
+- toujours dans l'agilité
+- PR qui ne passe pas TRAVIS
+
+Risque 
+- Client demande plus 
+- Requete API
+
+A Améliorer
+- dev to master
+- organisation fix notamment css
